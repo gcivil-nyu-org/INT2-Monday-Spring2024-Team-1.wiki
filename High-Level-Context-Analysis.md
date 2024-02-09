@@ -51,6 +51,18 @@ Healthcare workers can also make posts and answer questions from the users in th
 * As a healthcare worker, I want to reply to users’ posts.
 * As a healthcare worker, I want to edit and delete my posts and manage the replies to my posts.
 
+### Approve/Reject Healthcare service requests from users - Healthcare workers
+Healthcare workers can approve a verification request from users to make the health record verified or reject one that is invalid.
+* As a healthcare worker, I want to approve a verification request from a user so that his/her medical information is verified.
+* As a healthcare worker, I want to reject a verification request from a user so that his/her medical information is shown as invalid.
+* As a healthcare worker, I want to approve or reject several requests at once so that my work can be done faster.
+
+### Route healthcare service requests to healthcare workers - Hospital Admin
+Hospital Admin can route requests from users to different healthcare workers to deal with requests.
+* As a hospital admin, I want to decide who should deal with a certain request so that each request can be addressed properly.
+* As a hospital admin, I want to assign several requests to the same healthcare worker at once so that I can finish my work faster.
+
+
 
 ### Submit Health Requests - Users and Healthcare Workers
 Users should be able to submit health record requests to the hospital. This could be for a new vaccine that they have received or for an appointment
