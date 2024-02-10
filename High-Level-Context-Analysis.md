@@ -39,6 +39,8 @@ Healthcare workers should be able to access a patient’s health history. They s
 * As a Healthcare worker, I would also like to generate a report of the patient’s health history.
 
 
+
+
 ### Interact with Other Users in the Community - Users and Healthcare Workers
 Users can communicate with other users and healthcare workers in the community by posting a question, replying to the posts, or sending direct messages to other users.
 * As a user, I want to make posts about disease, health, healthcare, etc. to the community.
@@ -51,16 +53,6 @@ Healthcare workers can also make posts and answer questions from the users in th
 * As a healthcare worker, I want to reply to users’ posts.
 * As a healthcare worker, I want to edit and delete my posts and manage the replies to my posts.
 
-### Approve/Reject Healthcare service requests from users - Healthcare workers
-Healthcare workers can approve a verification request from users to make the health record verified or reject one that is invalid.
-* As a healthcare worker, I want to approve a verification request from a user so that his/her medical information is verified.
-* As a healthcare worker, I want to reject a verification request from a user so that his/her medical information is shown as invalid.
-* As a healthcare worker, I want to approve or reject several requests at once so that my work can be done faster.
-
-### Route healthcare service requests to healthcare workers - Hospital Admin
-Hospital Admin can route requests from users to different healthcare workers to deal with requests.
-* As a hospital admin, I want to decide who should deal with a certain request so that each request can be addressed properly.
-* As a hospital admin, I want to assign several requests to the same healthcare worker at once so that I can finish my work faster.
 
 
 
@@ -74,11 +66,15 @@ Hospital Admin staff should have the ability to submit a request to the patient�
 * As a Hospital Admin, I should be able to upload medical records into a User’s account (For eg: Blood test reports). 
 
 
+
+
 ### Handle Healthcare Service Requests from Patients - Healthcare Workers
 Healthcare workers can approve a verification request from users to make the health record verified or reject one that is invalid.
 * As a healthcare worker, I want to approve a verification request from a user so that his/her medical information is verified.
 * As a healthcare worker, I want to reject a verification request from a user so that his/her medical information is shown as invalid.
 * As a healthcare worker, I want to approve or reject several requests at once so that my work can be done faster.
+
+
 
 
 ### Edit Health Records - Users and Hospital Admin
@@ -87,6 +83,8 @@ Users will be able to edit their unapproved/rejected health record requests and 
 
 Hospital admins will be able to edit the unapproved/rejected health record requests and send them for approval to the respective doctor.
 * As a hospital admin, I want to edit the patients’ health record requests which are not yet approved or rejected so that I can send the correct appointment details to the doctor for review.
+
+
 
 
 ### Register for a Health Score Account - Users and Hospital Admin
@@ -103,10 +101,14 @@ Hospital/Pharmacy Admin can register an official account and healthcare workers�
 * As a Hospital/Pharmacy Admin, I want to update the organization name, location, opening hours, website URLs, and contact information.
 
 
+
+
 ### Route Healthcare Service Requests to Healthcare Workers - Hospital Admin
 Hospital Admin can route requests from users to different healthcare workers to deal with requests.
 * As a hospital admin, I want to decide who should deal with a certain request so that each request can be addressed properly.
 * As a hospital admin, I want to assign several requests to the same healthcare worker at once so that I can finish my work faster.
+
+
 
 
 ### Manage Healthcare Worker Accounts - Hospital Admin
@@ -115,10 +117,11 @@ The hospital admin will be able to manage the accounts of the employees at their
 * As a hospital admin, I want to delete a healthcare worker’s account from the hospital database when they leave the institution so sensitive hospital information is secure.
 
 
+
+
 ### Manage Hospital Networks and Hospital Admin Accounts - Health Score Admin
 The health score admin will be able to manage all hospital accounts in the network and manage all the admin accounts related to each hospital.
 * As a health score admin, I want to be able to view and edit details of all the hospitals in the network in order to keep the network secure and up-to-date.
 * As a health score admin, I want to be able to add hospitals to the network after they have been verified so that patients of the hospital can be included in the network.
 * As a health score admin, I want to assign and manage hospital admin accounts to a hospital when the institution is added to the network so hospitals can start creating their employee list as quickly as possible. 
 * As a health score admin, I want to be able to remove a hospital from the network so the network stays secure and up-to-date.
-
