@@ -1,6 +1,9 @@
 # High Level Context Analysis Diagram
 ![image](https://github.com/gcivil-nyu-org/INT2-Monday-Spring2024-Team-1/assets/22528898/644eb81a-1ead-4934-a96f-212baa5a0f2f)
 
+# Activity Diagram
+![image](https://github.com/gcivil-nyu-org/INT2-Monday-Spring2024-Team-1/assets/59840906/732f0862-21c8-4192-be7f-8ae0ffd0703b)
+
 # User Personas
 
 ### Patient/User
