@@ -1,4 +1,4 @@
-# High-Level Design
+# High Level Design
 ## Edit Health Records and Send Verification Request
 ```mermaid
 sequenceDiagram
