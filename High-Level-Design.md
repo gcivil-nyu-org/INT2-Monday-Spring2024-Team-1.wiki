@@ -19,7 +19,7 @@ Server->>Database: Track request
 
 ## To Hospital Admin
 
-## Log Health Records and Route Verification Requests to Healthcare Workers
+### Log Health Records and Route Verification Requests to Healthcare Workers
 
 ```mermaid
 sequenceDiagram
