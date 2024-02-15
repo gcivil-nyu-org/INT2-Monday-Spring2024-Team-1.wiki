@@ -2,7 +2,7 @@
 
 ## To User
 
-### Edit Health Records and Send Verification Request
+### Log Health Records and Send Verification Request
 
 ```mermaid
 sequenceDiagram
@@ -19,7 +19,7 @@ Server->>Database: Track request
 
 ## To Hospital Admin
 
-## Edit Health Records and Route Verification Requests to Healthcare Workers
+## Log Health Records and Route Verification Requests to Healthcare Workers
 
 ```mermaid
 sequenceDiagram
