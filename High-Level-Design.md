@@ -60,7 +60,9 @@ Server->>C: Display healthcare worker info
 end
 Hospital Admin->>C: Assign verification requests to corresponding healthcare worker
 C->>Server: Submit request
+activate Server
 Server-->>C: Yes/No
+deactivate Server
 Server->>Database: Track assignment data
 ```
 
