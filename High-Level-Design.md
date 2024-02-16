@@ -216,6 +216,33 @@ end
 
 ## To Health Score Admin
 
+### Health Score Admin Hospital Decision workflow
+
+```mermaid
+sequenceDiagram
+actor Health Score Admin
+   Health Score Admin->>AdminClient: Enter Credentials
+   AdminClient-->>AdminClient: Validation
+   AdminClient->>Server: Authenticate
+   Server->>Database: Validate
+   Database->>Server: Admin logged in
+   Server->>AdminClient: Admin Logged in
+   AdminClient->>Health Score Admin: Logged in
+  
+   Database->>Server: New Hospital Request
+   Server->>AdminClient: New Hospital Verification
+   AdminClient->>Health Score Admin: View Request
+  
+   alt Health Score Admin Approves
+       Health Score Admin->>AdminClient: Hospital Approved
+   else Health Score Admin Rejects
+       Health Score Admin->>AdminClient: Hospital Rejected
+   end
+   AdminClient->>Server: Hospital decision
+   Server->>Database: Decision Stored
+```
+
+
 ### Manage Hospital Networks and Hospital Admin Accounts
 
 ```mermaid
