@@ -2,6 +2,28 @@
 
 ## To User
 
+### User Registration Workflow
+```mermaid
+   actor User
+   User->>Client: Enters Details
+   Client-->>Client: Validate
+   User->> Client: Submit credentials
+   Client ->> Server: Submit Details
+   Server->>Database: User Present?
+   Database->>Server: Yes/No?
+   alt Yes
+       Server->>Client: User already present
+       Client-->>Client: Error
+       Client ->> User: Enter different credentials
+   else Not present
+       Server->>Database: New account created
+       Database->>Server: Account Created
+       Server->>Client: Account Created
+       Client->>User: Account Created
+   end
+```
+
+
 ### Log Health Records and Send Verification Request
 ```mermaid
 sequenceDiagram
