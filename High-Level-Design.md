@@ -45,8 +45,8 @@ opt Filtering
     end
 end
 ```
-### Interact with Other Users in the Community - Users and Healthcare Workers
-### Create New Posts, Edit or Delete Posts
+
+### Create New Posts, Edit or Delete Posts in the Community
 
 ```mermaid
 sequenceDiagram
@@ -65,6 +65,28 @@ sequenceDiagram
     Database -->>- Server: Confirm Updates
     Server -->>- Front-end: Return Status of Updates
     Front-end -->>- User: Hide or Display the Edited Post
+```
+
+### Make comments and reply to the comments of a post
+```Mermaid
+sequenceDiagram
+    actor Poster
+    actor Commenter
+    Commenter ->>+ Front-end: Send comment request
+    Front-end ->>+ Server: Request to add a comment
+    Server ->>+ Database: Store comment
+    Database -->>- Server: Confirm comment storage
+    Server -->>- Front-end: Return success message
+    Front-end -->> Commenter: Display comment
+
+    Front-end -->>- Poster: Notify of new comment
+    Poster ->>+ Front-end: Submit reply content
+    Front-end ->>+ Server: Request to add a reply.
+    Server ->>+ Database: Store reply.
+    Database -->>- Server: Confirm reply storage
+    Server -->>- Front-end: Return success message
+    Front-end -->>- Poster: Display reply
+
 ```
 
 
