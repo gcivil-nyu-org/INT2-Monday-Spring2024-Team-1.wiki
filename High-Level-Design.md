@@ -68,7 +68,7 @@ sequenceDiagram
 ```
 
 ### Make comments and reply to the comments of a post
-```Mermaid
+```mermaid
 sequenceDiagram
     actor Poster
     actor Commenter
