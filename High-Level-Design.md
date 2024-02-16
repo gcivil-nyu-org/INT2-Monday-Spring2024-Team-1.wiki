@@ -20,6 +20,32 @@ deactivate Server
 Server->>Database: Track request
 ```
 
+### View Health History
+```mermaid
+sequenceDiagram
+actor User
+User->>+Health Score Page: Open Health Score Page
+Health Score Page->>+Server Side: Send Request
+Server Side->>+Database: Query User Health Records
+Database-->>-Server Side: Retrieve Database Listings
+Server Side-->>-Health Score Page: Return Request
+Health Score Page-->>-User: Display the Health History
+opt Filtering
+    User->>+Health Score Page: Input Filtering Criteria
+    Health Score Page->>+Server Side: Send Request
+    Server Side->>+Database: Query Filtered User Health Records
+    alt criteria met
+        Database-->>Server Side: Retrieve Filtered Database Listings
+        Server Side-->>Health Score Page: Return Request
+        Health Score Page-->>User: Display Filtered Health History
+    else criteria not met
+        Database-->>-Server Side: No Database Retreival
+        Server Side-->>-Health Score Page: Return Empty Request
+        Health Score Page-->>-User: No Results Displayed
+    end
+end
+```
+
 ## To Hospital Admin
 
 ### Log Health Records and Route Verification Requests to Healthcare Workers
@@ -89,4 +115,33 @@ activate Server
 Server-->>C: Yes/No
 deactivate Server
 Server->>Database: Update health records with approved/rejected status
+```
+
+### View Health History
+```mermaid
+sequenceDiagram
+actor Healthcare Worker
+Healthcare Worker->>+Health Score Page: Open Health Score Page
+Healthcare Worker->>+Health Score Page: Request Access to Patient Data
+Health Score Page->>+Server Side: Send Request
+Server Side->>+User: Pass Along Request for Access
+User-->>-Server Side: Approval Granted
+Server Side->>+Database: Query User Health Records
+Database-->>-Server Side: Retrieve Database Listings
+Server Side-->>-Health Score Page: Return Request
+Health Score Page-->>-Healthcare Worker: Display the Health History
+opt Filtering
+    Healthcare Worker->>+Health Score Page: Input Filtering Criteria
+    Health Score Page->>+Server Side: Send Request
+    Server Side->>+Database: Query Filtered User Health Records
+    alt criteria met
+        Database-->>Server Side: Retrieve Filtered Database Listings
+        Server Side-->>Health Score Page: Return Request
+        Health Score Page-->>Healthcare Worker: Display Filtered Health History
+    else criteria not met
+        Database-->>-Server Side: No Database Retreival
+        Server Side-->>-Health Score Page: Return Empty Request
+        Health Score Page-->>-Healthcare Worker: No Results Displayed
+    end
+end
 ```
