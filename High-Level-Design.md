@@ -45,6 +45,29 @@ opt Filtering
     end
 end
 ```
+### Interact with Other Users in the Community - Users and Healthcare Workers
+### Create New Posts, Edit or Delete Posts
+
+```mermaid
+sequenceDiagram
+    actor User
+
+    User ->>+ Front-end: Create a New Post
+    Front-end ->>+ Server:  Submit New Post Request
+    Server ->>+ Database: Store New Post
+    Database -->>- Server: "Post Stored Successfully"
+    Server -->>- Front-end: Return Post Status
+    Front-end -->>- User: Display the New Post
+
+    User ->>+ Front-end: Submit Edited Content or Request for Deletion
+    Front-end ->>+ Server:  Send Requests
+    Server ->>+ Database: Update the status of the Post
+    Database -->>- Server: Confirm Updates
+    Server -->>- Front-end: Return Status of Updates
+    Front-end -->>- User: Hide or Display the Edited Post
+```
+
+
 
 ## To Hospital Admin
 
