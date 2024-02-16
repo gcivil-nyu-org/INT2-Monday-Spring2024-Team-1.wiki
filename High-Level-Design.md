@@ -116,6 +116,29 @@ sequenceDiagram
 
 ## To Hospital Admin
 
+### Hospital Admin hospital addition workflow
+```mermaid
+sequenceDiagram
+actor HospitalAdmin   
+   HospitalAdmin->>Client: Enter Credentials
+   Client-->>Client: Validation
+   Client->>Server: Authenticate
+   Server->>Database: Validate
+   Database->>Server: Admin logged in
+   Server->>Client: Admin Logged in
+   Client->>HospitalAdmin: Logged in
+
+
+   HospitalAdmin->>Client: Enter new hospital Details
+   Client-->>Client: Validate
+   HospitalAdmin->>Client: Submit details
+   Client->>Server: Details sent
+   Server->>Database: Details added with pending status
+   Database->>Server: Sent for Approval
+   Server->>Client: Sent for Approval
+   Client->>HospitalAdmin: Pending Approval
+```
+
 ### Log Health Records and Route Verification Requests to Healthcare Workers
 ```mermaid
 sequenceDiagram
