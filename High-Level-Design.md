@@ -190,3 +190,59 @@ opt Filtering
     end
 end
 ```
+
+## To Health Score Admin
+
+### Manage Hospital Networks and Hospital Admin Accounts
+
+```mermaid
+sequenceDiagram
+Actor Health Score Admin
+Health Score Admin ->> Client (Health Score Admin Portal): Edit Hospital Details
+activate Client (Health Score Admin Portal)
+Client (Health Score Admin Portal) ->> Server: Request Edit Hospital Details
+activate Server
+Server ->> Database: Update Hospital Details
+activate Database
+Database -->> Server: Update Result
+Server -->> Client (Health Score Admin Portal): Update Result
+deactivate Server
+Client (Health Score Admin Portal) -->> Health Score Admin: Update Result
+deactivate Client (Health Score Admin Portal)
+
+Health Score Admin ->> Client (Health Score Admin Portal): Add New Hospital
+activate Client (Health Score Admin Portal)
+Client (Health Score Admin Portal) ->> Server: Request Add New Hospital
+activate Server
+Server ->> Database: Add New Hospital
+activate Database
+Database -->> Server: Add Hospital Result
+Server -->> Client (Health Score Admin Portal): Add Hospital Result
+deactivate Server
+Client (Health Score Admin Portal) -->> Health Score Admin: Add Hospital Result
+deactivate Client (Health Score Admin Portal)
+
+Health Score Admin ->> Client (Health Score Admin Portal): Assign Admin to Hospital
+activate Client (Health Score Admin Portal)
+Client (Health Score Admin Portal) ->> Server: Request Assign Admin
+activate Server
+Server ->> Database: Update Hospital Admin
+activate Database
+Database -->> Server: Update Result
+Server -->> Client (Health Score Admin Portal): Update Result
+deactivate Server
+Client (Health Score Admin Portal) -->> Health Score Admin: Update Result
+deactivate Client (Health Score Admin Portal)
+
+Health Score Admin ->> Client (Health Score Admin Portal): Remove Hospital
+activate Client (Health Score Admin Portal)
+Client (Health Score Admin Portal) ->> Server: Request Remove Hospital
+activate Server
+Server ->> Database: Delete Hospital
+activate Database
+Database -->> Server: Delete Result
+Server -->> Client (Health Score Admin Portal): Delete Result
+deactivate Server
+Client (Health Score Admin Portal) -->> Health Score Admin: Delete Result
+deactivate Client (Health Score Admin Portal)
+```
